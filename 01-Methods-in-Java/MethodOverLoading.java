@@ -1,4 +1,5 @@
 public class MethodOverLoading{
+    //Multiple function of same name- they can exist if the parameters different
     public static void main(String[] args){
         fun(67);
         fun("vishnu");
