@@ -1,3 +1,4 @@
+package methods;
 public class BlockScoping {
     public static void main(String[] args) {
         int a = 10;

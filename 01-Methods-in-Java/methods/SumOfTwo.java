@@ -1,3 +1,4 @@
+package methods;
 class SumOfTwo{
     public static void main(String[] args){
         sum();//Method call

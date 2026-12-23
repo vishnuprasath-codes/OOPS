@@ -1,3 +1,4 @@
+package methods;
 public class VarArgs {
     public static void main(String[] args) {
         sum(10, 20);

@@ -1,3 +1,4 @@
+package methods;
 public class Return {
     public static void main(String[] args){
         int ans=sum(); //function call and assign the value to ans

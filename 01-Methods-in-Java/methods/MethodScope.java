@@ -1,3 +1,4 @@
+package methods;
 public class MethodScope {
     //you can only access a variable inside the funtion, cant use outside the function
     public static void main(String[] args) {

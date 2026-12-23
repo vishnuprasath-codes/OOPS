@@ -1,3 +1,4 @@
+package methods;
 public class Parameter_Argument {
     public static void main(String[] args) {
         int ans=sum(15,9);//Arguments
